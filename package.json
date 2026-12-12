@@ -1,0 +1,29 @@
+{
+  "name": "tally-mcp",
+  "version": "7.14.0",
+  "description": "Tally MCP by AI Dhurandhar - connect TallyPrime ERP data to Claude and other MCP-compatible AI clients",
+  "type": "module",
+  "main": "dist/server.mjs",
+  "scripts": {
+    "start": "node dist/index.mjs",
+    "start:http": "node dist/server.mjs",
+    "pack": "npx -y @anthropic-ai/mcpb pack . tally-mcp.mcpb"
+  },
+  "author": "CA Shailesh Wadhawaniya (AI Dhurandhar) <https://shaileshai.qzz.io>",
+  "license": "MIT",
+  "homepage": "https://shaileshai.qzz.io",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.16",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "fast-xml-parser": "^5.12.1",
+    "nunjucks": "^3.2.4"
+  },
+  "devDependencies": {
+    "@types/emscripten": "^1.41.6",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.6",
+    "@types/nunjucks": "^3.2.6"
+  }
+}
