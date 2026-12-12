@@ -1,0 +1,748 @@
+{
+  "company": {
+    "name": "Shree Krishna Electricals",
+    "state": "Gujarat",
+    "gstin": "24AAQFS4821K1ZU"
+  },
+  "period": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "ledgers_existing": [
+    "Cash",
+    "Profit & Loss A/c"
+  ],
+  "new_ledgers": [
+    {
+      "name": "Patel Wires & Cables",
+      "parent": "Sundry Creditors",
+      "gstin": "24AAKFP7310M1Z1",
+      "state": "Gujarat"
+    },
+    {
+      "name": "Mumbai Switchgear Pvt Ltd",
+      "parent": "Sundry Creditors",
+      "gstin": "27AABCM5562Q1ZV",
+      "state": "Maharashtra"
+    },
+    {
+      "name": "Speedlink Broadband Pvt Ltd",
+      "parent": "Sundry Creditors",
+      "gstin": "24AAFCS6619B1ZM",
+      "state": "Gujarat"
+    },
+    {
+      "name": "Kirit Shah (Landlord)",
+      "parent": "Sundry Creditors",
+      "state": "Gujarat"
+    },
+    {
+      "name": "Sabarmati Power Distribution Ltd",
+      "parent": "Sundry Creditors",
+      "state": "Gujarat"
+    },
+    {
+      "name": "Om Builders",
+      "parent": "Sundry Debtors",
+      "gstin": "24AAEFO2287D1ZH",
+      "state": "Gujarat"
+    },
+    {
+      "name": "Rajasthan Infra Projects LLP",
+      "parent": "Sundry Debtors",
+      "gstin": "08AAWFR9034H1ZJ",
+      "state": "Rajasthan"
+    },
+    {
+      "name": "Purchase @18% - Local",
+      "parent": "Purchase Accounts"
+    },
+    {
+      "name": "Purchase @18% - Interstate",
+      "parent": "Purchase Accounts"
+    },
+    {
+      "name": "Sales @18% - Local",
+      "parent": "Sales Accounts"
+    },
+    {
+      "name": "Sales @18% - Interstate",
+      "parent": "Sales Accounts"
+    },
+    {
+      "name": "Input CGST",
+      "parent": "Duties & Taxes"
+    },
+    {
+      "name": "Input SGST",
+      "parent": "Duties & Taxes"
+    },
+    {
+      "name": "Input IGST",
+      "parent": "Duties & Taxes"
+    },
+    {
+      "name": "Output CGST",
+      "parent": "Duties & Taxes"
+    },
+    {
+      "name": "Output SGST",
+      "parent": "Duties & Taxes"
+    },
+    {
+      "name": "Output IGST",
+      "parent": "Duties & Taxes"
+    },
+    {
+      "name": "Office Rent",
+      "parent": "Indirect Expenses"
+    },
+    {
+      "name": "Internet Charges",
+      "parent": "Indirect Expenses"
+    },
+    {
+      "name": "Electricity Charges",
+      "parent": "Indirect Expenses"
+    },
+    {
+      "name": "Printing & Stationery",
+      "parent": "Indirect Expenses"
+    },
+    {
+      "name": "Bank Charges",
+      "parent": "Indirect Expenses"
+    },
+    {
+      "name": "Bank Interest Received",
+      "parent": "Indirect Incomes"
+    },
+    {
+      "name": "Suspense A/c",
+      "parent": "Suspense A/c"
+    },
+    {
+      "name": "Gujarat Mercantile Bank",
+      "parent": "Bank Accounts",
+      "opening_balance": -250000
+    },
+    {
+      "name": "Partners Capital A/c",
+      "parent": "Capital Account",
+      "opening_balance": 250000
+    }
+  ],
+  "vouchers": [
+    {
+      "id": "B01",
+      "kind": "purchase",
+      "date": "2026-11-03",
+      "number": "PWC/26-27/418",
+      "party": "Patel Wires & Cables",
+      "narration": "Purchase inv PWC/26-27/418 dt 03-11-2026 - copper wire 1.5 & 2.5 sq mm",
+      "source": "purchase-invoice-patel-wires.pdf",
+      "lines": [
+        {
+          "ledger": "Purchase @18% - Local",
+          "amount": -88000
+        },
+        {
+          "ledger": "Input CGST",
+          "amount": -7920
+        },
+        {
+          "ledger": "Input SGST",
+          "amount": -7920
+        },
+        {
+          "ledger": "Patel Wires & Cables",
+          "amount": 103840
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "party_gstin": "24AAKFP7310M1Z1",
+      "party_state": "Gujarat",
+      "gst": {
+        "taxable": 88000,
+        "rate": 18,
+        "cgst": 7920,
+        "sgst": 7920,
+        "igst": 0
+      }
+    },
+    {
+      "id": "B02",
+      "kind": "purchase",
+      "date": "2026-11-07",
+      "number": "MSG/2026/1187",
+      "party": "Mumbai Switchgear Pvt Ltd",
+      "narration": "Purchase inv MSG/2026/1187 dt 07-11-2026 - MCB and RCCB",
+      "source": "purchase-invoice-mumbai-switchgear.pdf",
+      "lines": [
+        {
+          "ledger": "Purchase @18% - Interstate",
+          "amount": -95000
+        },
+        {
+          "ledger": "Input IGST",
+          "amount": -17100
+        },
+        {
+          "ledger": "Mumbai Switchgear Pvt Ltd",
+          "amount": 112100
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "party_gstin": "27AABCM5562Q1ZV",
+      "party_state": "Maharashtra",
+      "gst": {
+        "taxable": 95000,
+        "rate": 18,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 17100
+      }
+    },
+    {
+      "id": "B03",
+      "kind": "sales",
+      "date": "2026-11-10",
+      "number": "SKE/26-27/0211",
+      "party": "Om Builders",
+      "narration": "Sales inv SKE/26-27/0211 dt 10-11-2026 - wire and MCB",
+      "source": "sales-invoice-0211-om-builders.pdf",
+      "lines": [
+        {
+          "ledger": "Om Builders",
+          "amount": -77644
+        },
+        {
+          "ledger": "Sales @18% - Local",
+          "amount": 65800
+        },
+        {
+          "ledger": "Output CGST",
+          "amount": 5922
+        },
+        {
+          "ledger": "Output SGST",
+          "amount": 5922
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "party_gstin": "24AAEFO2287D1ZH",
+      "party_state": "Gujarat",
+      "gst": {
+        "taxable": 65800,
+        "rate": 18,
+        "cgst": 5922,
+        "sgst": 5922,
+        "igst": 0
+      }
+    },
+    {
+      "id": "B04",
+      "kind": "sales",
+      "date": "2026-11-14",
+      "number": "SKE/26-27/0212",
+      "party": "Rajasthan Infra Projects LLP",
+      "narration": "Sales inv SKE/26-27/0212 dt 14-11-2026 - RCCB and wire",
+      "source": "sales-invoice-0212-rajasthan-infra.pdf",
+      "lines": [
+        {
+          "ledger": "Rajasthan Infra Projects LLP",
+          "amount": -106200
+        },
+        {
+          "ledger": "Sales @18% - Interstate",
+          "amount": 90000
+        },
+        {
+          "ledger": "Output IGST",
+          "amount": 16200
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "party_gstin": "08AAWFR9034H1ZJ",
+      "party_state": "Rajasthan",
+      "gst": {
+        "taxable": 90000,
+        "rate": 18,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 16200
+      }
+    },
+    {
+      "id": "B05",
+      "kind": "sales",
+      "date": "2026-11-21",
+      "number": "SKE/26-27/0213",
+      "party": "Om Builders",
+      "narration": "Sales inv SKE/26-27/0213 dt 21-11-2026 - MCB and wire",
+      "source": "sales-invoice-0213-om-builders.pdf",
+      "lines": [
+        {
+          "ledger": "Om Builders",
+          "amount": -34456
+        },
+        {
+          "ledger": "Sales @18% - Local",
+          "amount": 29200
+        },
+        {
+          "ledger": "Output CGST",
+          "amount": 2628
+        },
+        {
+          "ledger": "Output SGST",
+          "amount": 2628
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "party_gstin": "24AAEFO2287D1ZH",
+      "party_state": "Gujarat",
+      "gst": {
+        "taxable": 29200,
+        "rate": 18,
+        "cgst": 2628,
+        "sgst": 2628,
+        "igst": 0
+      }
+    },
+    {
+      "id": "B06",
+      "kind": "expense",
+      "date": "2026-11-01",
+      "number": "R/26-27/08",
+      "party": "Kirit Shah (Landlord)",
+      "narration": "Rent bill R/26-27/08 dt 01-11-2026 - shop rent Nov 2026",
+      "source": "rent-bill-kirit-shah-nov-2026.pdf",
+      "lines": [
+        {
+          "ledger": "Office Rent",
+          "amount": -25000
+        },
+        {
+          "ledger": "Kirit Shah (Landlord)",
+          "amount": 25000
+        }
+      ],
+      "confidence": "medium",
+      "flags": [
+        "Rent Rs 25,000/month - check TDS u/s 194-I applicability (threshold)"
+      ],
+      "party_state": "Gujarat"
+    },
+    {
+      "id": "B07",
+      "kind": "expense",
+      "date": "2026-11-05",
+      "number": "SB/2611/0457",
+      "party": "Speedlink Broadband Pvt Ltd",
+      "narration": "Internet bill SB/2611/0457 dt 05-11-2026 - fibre rental Nov 2026",
+      "source": "internet-bill-speedlink-nov-2026.pdf",
+      "lines": [
+        {
+          "ledger": "Internet Charges",
+          "amount": -2500
+        },
+        {
+          "ledger": "Input CGST",
+          "amount": -225
+        },
+        {
+          "ledger": "Input SGST",
+          "amount": -225
+        },
+        {
+          "ledger": "Speedlink Broadband Pvt Ltd",
+          "amount": 2950
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "party_gstin": "24AAFCS6619B1ZM",
+      "party_state": "Gujarat",
+      "gst": {
+        "taxable": 2500,
+        "rate": 18,
+        "cgst": 225,
+        "sgst": 225,
+        "igst": 0
+      }
+    },
+    {
+      "id": "B08",
+      "kind": "expense",
+      "date": "2026-11-12",
+      "number": "EB/1100457823/1126",
+      "party": "Sabarmati Power Distribution Ltd",
+      "narration": "Electricity bill EB/1100457823/1126 dt 12-11-2026 - cons 1100457823",
+      "source": "electricity-bill-sabarmati-power-nov-2026.pdf",
+      "lines": [
+        {
+          "ledger": "Electricity Charges",
+          "amount": -6840
+        },
+        {
+          "ledger": "Sabarmati Power Distribution Ltd",
+          "amount": 6840
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "party_state": "Gujarat"
+    },
+    {
+      "id": "C01",
+      "kind": "payment",
+      "date": "2026-11-16",
+      "number": "2847",
+      "party": "Navrang Stationers",
+      "narration": "Cash memo 2847 dt 16-11-2026 Navrang Stationers - A4 paper and pens",
+      "source": "cash-memo-navrang-stationers.jpg",
+      "bank": {
+        "ledger": "Cash",
+        "txn_type": "Cash"
+      },
+      "lines": [
+        {
+          "ledger": "Printing & Stationery",
+          "amount": -1180
+        },
+        {
+          "ledger": "Cash",
+          "amount": 1180
+        }
+      ],
+      "confidence": "medium",
+      "flags": [
+        "Handwritten cash memo - figures read as 4 x 260 + 140 = 1,180; no GST shown"
+      ]
+    },
+    {
+      "id": "K01",
+      "kind": "payment",
+      "date": "2026-11-01",
+      "party": "Kirit Shah (Landlord)",
+      "narration": "NEFT to Kirit Shah - rent Nov 2026 - R/26-27/08 - UTR N305261234567",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 1",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "e-Fund Transfer",
+        "instrument": "N305261234567"
+      },
+      "lines": [
+        {
+          "ledger": "Kirit Shah (Landlord)",
+          "amount": -25000
+        },
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": 25000
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "matches": "B06"
+    },
+    {
+      "id": "K02",
+      "kind": "payment",
+      "date": "2026-11-06",
+      "party": "Speedlink Broadband Pvt Ltd",
+      "narration": "UPI to Speedlink Broadband - SB/2611/0457 - ref 631012458812",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 2",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "UPI",
+        "instrument": "631012458812",
+        "vpa": "speedlink@gmbank"
+      },
+      "lines": [
+        {
+          "ledger": "Speedlink Broadband Pvt Ltd",
+          "amount": -2950
+        },
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": 2950
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "matches": "B07"
+    },
+    {
+      "id": "K03",
+      "kind": "payment",
+      "date": "2026-11-08",
+      "party": "Patel Wires & Cables",
+      "narration": "NEFT to Patel Wires & Cables - PWC/26-27/418 - UTR N312261298765",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 3",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "e-Fund Transfer",
+        "instrument": "N312261298765"
+      },
+      "lines": [
+        {
+          "ledger": "Patel Wires & Cables",
+          "amount": -103840
+        },
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": 103840
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "matches": "B01"
+    },
+    {
+      "id": "K04",
+      "kind": "receipt",
+      "date": "2026-11-12",
+      "party": "Om Builders",
+      "narration": "RTGS from Om Builders - SKE/26-27/0211 - UTR GMBKR52026111200042",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 4",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "e-Fund Transfer",
+        "instrument": "GMBKR52026111200042"
+      },
+      "lines": [
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": -77644
+        },
+        {
+          "ledger": "Om Builders",
+          "amount": 77644
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "matches": "B03"
+    },
+    {
+      "id": "K05",
+      "kind": "payment",
+      "date": "2026-11-15",
+      "party": "Mumbai Switchgear Pvt Ltd",
+      "narration": "NEFT to Mumbai Switchgear - part payment against MSG/2026/1187 - UTR N319261311190",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 5",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "e-Fund Transfer",
+        "instrument": "N319261311190"
+      },
+      "lines": [
+        {
+          "ledger": "Mumbai Switchgear Pvt Ltd",
+          "amount": -60000
+        },
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": 60000
+        }
+      ],
+      "confidence": "medium",
+      "flags": [
+        "Part payment 60,000 of 1,12,100 - balance 52,100 stays outstanding"
+      ],
+      "matches": "B02"
+    },
+    {
+      "id": "K06",
+      "kind": "receipt",
+      "date": "2026-11-18",
+      "party": "Rajasthan Infra Projects LLP",
+      "narration": "NEFT from Rajasthan Infra Projects LLP - SKE/26-27/0212 - UTR N322264478120",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 6",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "e-Fund Transfer",
+        "instrument": "N322264478120"
+      },
+      "lines": [
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": -106200
+        },
+        {
+          "ledger": "Rajasthan Infra Projects LLP",
+          "amount": 106200
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "matches": "B04"
+    },
+    {
+      "id": "K07",
+      "kind": "payment",
+      "date": "2026-11-20",
+      "party": "Sabarmati Power Distribution Ltd",
+      "narration": "Bill pay to Sabarmati Power - cons 1100457823 - ref BP2011784512",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 7",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "e-Fund Transfer",
+        "instrument": "BP2011784512"
+      },
+      "lines": [
+        {
+          "ledger": "Sabarmati Power Distribution Ltd",
+          "amount": -6840
+        },
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": 6840
+        }
+      ],
+      "confidence": "high",
+      "flags": [],
+      "matches": "B08"
+    },
+    {
+      "id": "K08",
+      "kind": "contra",
+      "date": "2026-11-22",
+      "party": "Cash",
+      "narration": "ATM cash withdrawal - GMB0421 Navrangpura",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 8",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "ATM",
+        "instrument": "ATM421221126"
+      },
+      "lines": [
+        {
+          "ledger": "Cash",
+          "amount": -10000
+        },
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": 10000
+        }
+      ],
+      "confidence": "high",
+      "flags": []
+    },
+    {
+      "id": "K09",
+      "kind": "receipt",
+      "date": "2026-11-24",
+      "party": "Ramesh Kumar (unidentified)",
+      "narration": "UPI from Ramesh Kumar 9876543210@okaxis - ref 632814456790 - not identified",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 9",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "UPI",
+        "instrument": "632814456790",
+        "vpa": "9876543210@okaxis"
+      },
+      "lines": [
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": -5000
+        },
+        {
+          "ledger": "Suspense A/c",
+          "amount": 5000
+        }
+      ],
+      "confidence": "low",
+      "flags": [
+        "Unidentified UPI credit from Ramesh Kumar - who is this? Parked in Suspense until you decide"
+      ]
+    },
+    {
+      "id": "K10",
+      "kind": "receipt",
+      "date": "2026-11-27",
+      "party": "Om Builders",
+      "narration": "Cheque 000318 from Om Builders - part against SKE/26-27/0213",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 10",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "Cheque/DD",
+        "instrument": "000318"
+      },
+      "lines": [
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": -20000
+        },
+        {
+          "ledger": "Om Builders",
+          "amount": 20000
+        }
+      ],
+      "confidence": "medium",
+      "flags": [
+        "Part receipt 20,000 of 34,456 - balance 14,456 stays outstanding"
+      ],
+      "matches": "B05"
+    },
+    {
+      "id": "K11",
+      "kind": "payment",
+      "date": "2026-11-29",
+      "party": "Bank Charges",
+      "narration": "Bank service charges incl GST - Nov 2026",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 11",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "Others",
+        "instrument": "SC291126"
+      },
+      "lines": [
+        {
+          "ledger": "Bank Charges",
+          "amount": -295
+        },
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": 295
+        }
+      ],
+      "confidence": "medium",
+      "flags": [
+        "Charges shown incl GST - booked fully to Bank Charges; claim ITC only against bank's GST invoice"
+      ]
+    },
+    {
+      "id": "K12",
+      "kind": "receipt",
+      "date": "2026-11-30",
+      "party": "Bank Interest Received",
+      "narration": "Interest credited by bank - Nov 2026",
+      "source": "bank-statement-gmb-nov-2026.xlsx row 12",
+      "bank": {
+        "ledger": "Gujarat Mercantile Bank",
+        "txn_type": "Others",
+        "instrument": "INT301126"
+      },
+      "lines": [
+        {
+          "ledger": "Gujarat Mercantile Bank",
+          "amount": -412
+        },
+        {
+          "ledger": "Bank Interest Received",
+          "amount": 412
+        }
+      ],
+      "confidence": "high",
+      "flags": []
+    }
+  ]
+}

@@ -9,6 +9,34 @@ Built and maintained by **CA Shailesh Wadhawaniya**, **AI Dhurandhar**.
 
 ---
 
+## ⬇️ Downloads
+
+All in the [`releases`](releases) folder. Open a file and click **Download raw file**.
+
+| File | What it is | How to use it |
+|---|---|---|
+| [`tally-mcp-ai-dhurandhar-v7.14.mcpb`](releases/tally-mcp-ai-dhurandhar-v7.14.mcpb) | The Tally connector | Claude Desktop → Settings → Extensions → Install Extension |
+| [`tally-auto-entry.zip`](releases/tally-auto-entry.zip) | **Tally Auto Entry** skill: documents → Tally vouchers | Upload in Claude → Settings → Skills |
+| [`tally-demo-shree-krishna-electricals.zip`](releases/tally-demo-shree-krishna-electricals.zip) | Demo client folder: invoices, bills, cash memo, bank statement, plus expected output | Unzip; follow `DEMO-GUIDE.md` |
+
+---
+
+## Tally Auto Entry skill
+
+Give Claude a folder of a client's documents (purchase and sales invoices, expense bills, photos of cash memos,
+bank statements in Excel or CSV) and say *"post these into Tally"*. The skill:
+
+1. reads every document, including scans and handwritten memos;
+2. drafts the vouchers: GST split (CGST/SGST vs IGST from the GSTIN state codes), party ledgers, and bank lines matched to bills;
+3. checks the batch: debits equal credits, GST maths, GSTIN checksum, duplicates, dates;
+4. shows you one preview, with flagged items such as part payments, unidentified credits and TDS checks;
+5. after your approval, posts through this connector (Regular or Optional vouchers) and checks the bank balance in Tally.
+
+It also produces a **review CSV** and a **Tally XML import file** (proper Sales/Purchase vouchers) if you'd rather import manually.
+Source: [`skills/tally-auto-entry`](skills/tally-auto-entry) · Demo: [`demo`](demo) · Presenter guide: [`demo/DEMO-GUIDE.md`](demo/DEMO-GUIDE.md)
+
+---
+
 ## What you can do
 
 | Area | Examples |
@@ -38,7 +66,7 @@ Every report the AI builds from this connector ends with a credit line:
 
 ### Option A: one-click extension (recommended)
 
-1. Download `tally-mcp-ai-dhurandhar-v7.14.mcpb` from the **Releases** page of this repository.
+1. Download [`tally-mcp-ai-dhurandhar-v7.14.mcpb`](releases/tally-mcp-ai-dhurandhar-v7.14.mcpb) from the `releases` folder (open it → **Download raw file**).
 2. In Claude Desktop, open **Settings → Extensions → Advanced settings → Install Extension…** and pick the downloaded file.
 3. Confirm the install. Keep host as `localhost` and port as `9000` unless Tally runs on another computer.
 4. Start a new chat and ask: *"List the companies open in Tally."*

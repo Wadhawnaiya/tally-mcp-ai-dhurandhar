@@ -1,4 +1,4 @@
 node_modules/
-*.mcpb
 .env
 .DS_Store
+__pycache__/

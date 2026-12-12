@@ -1,0 +1,587 @@
+{
+  "company": "Shree Krishna Electricals",
+  "optional": false,
+  "held_back_low_confidence": [
+    "K09"
+  ],
+  "steps": [
+    {
+      "tool": "ledger-create-update",
+      "args": {
+        "masters": [
+          {
+            "name": "Patel Wires & Cables",
+            "parent": "Sundry Creditors"
+          },
+          {
+            "name": "Mumbai Switchgear Pvt Ltd",
+            "parent": "Sundry Creditors"
+          },
+          {
+            "name": "Speedlink Broadband Pvt Ltd",
+            "parent": "Sundry Creditors"
+          },
+          {
+            "name": "Kirit Shah (Landlord)",
+            "parent": "Sundry Creditors"
+          },
+          {
+            "name": "Sabarmati Power Distribution Ltd",
+            "parent": "Sundry Creditors"
+          },
+          {
+            "name": "Om Builders",
+            "parent": "Sundry Debtors"
+          },
+          {
+            "name": "Rajasthan Infra Projects LLP",
+            "parent": "Sundry Debtors"
+          },
+          {
+            "name": "Purchase @18% - Local",
+            "parent": "Purchase Accounts"
+          },
+          {
+            "name": "Purchase @18% - Interstate",
+            "parent": "Purchase Accounts"
+          },
+          {
+            "name": "Sales @18% - Local",
+            "parent": "Sales Accounts"
+          },
+          {
+            "name": "Sales @18% - Interstate",
+            "parent": "Sales Accounts"
+          },
+          {
+            "name": "Input CGST",
+            "parent": "Duties & Taxes"
+          },
+          {
+            "name": "Input SGST",
+            "parent": "Duties & Taxes"
+          },
+          {
+            "name": "Input IGST",
+            "parent": "Duties & Taxes"
+          },
+          {
+            "name": "Output CGST",
+            "parent": "Duties & Taxes"
+          },
+          {
+            "name": "Output SGST",
+            "parent": "Duties & Taxes"
+          },
+          {
+            "name": "Output IGST",
+            "parent": "Duties & Taxes"
+          },
+          {
+            "name": "Office Rent",
+            "parent": "Indirect Expenses"
+          },
+          {
+            "name": "Internet Charges",
+            "parent": "Indirect Expenses"
+          },
+          {
+            "name": "Electricity Charges",
+            "parent": "Indirect Expenses"
+          },
+          {
+            "name": "Printing & Stationery",
+            "parent": "Indirect Expenses"
+          },
+          {
+            "name": "Bank Charges",
+            "parent": "Indirect Expenses"
+          },
+          {
+            "name": "Bank Interest Received",
+            "parent": "Indirect Incomes"
+          },
+          {
+            "name": "Suspense A/c",
+            "parent": "Suspense A/c"
+          },
+          {
+            "name": "Gujarat Mercantile Bank",
+            "parent": "Bank Accounts",
+            "openingBalance": -250000.0
+          },
+          {
+            "name": "Partners Capital A/c",
+            "parent": "Capital Account",
+            "openingBalance": 250000.0
+          }
+        ],
+        "targetCompany": "Shree Krishna Electricals"
+      }
+    },
+    {
+      "tool": "voucher-journal",
+      "voucher_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08"
+      ],
+      "args": {
+        "vouchers": [
+          {
+            "date": "2026-11-03",
+            "voucherType": "Journal",
+            "voucherNumber": "PWC/26-27/418",
+            "narration": "Purchase inv PWC/26-27/418 dt 03-11-2026 - copper wire 1.5 & 2.5 sq mm",
+            "accountingEntry": [
+              {
+                "ledgerName": "Purchase @18% - Local",
+                "amount": -88000.0
+              },
+              {
+                "ledgerName": "Input CGST",
+                "amount": -7920.0
+              },
+              {
+                "ledgerName": "Input SGST",
+                "amount": -7920.0
+              },
+              {
+                "ledgerName": "Patel Wires & Cables",
+                "amount": 103840.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-07",
+            "voucherType": "Journal",
+            "voucherNumber": "MSG/2026/1187",
+            "narration": "Purchase inv MSG/2026/1187 dt 07-11-2026 - MCB and RCCB",
+            "accountingEntry": [
+              {
+                "ledgerName": "Purchase @18% - Interstate",
+                "amount": -95000.0
+              },
+              {
+                "ledgerName": "Input IGST",
+                "amount": -17100.0
+              },
+              {
+                "ledgerName": "Mumbai Switchgear Pvt Ltd",
+                "amount": 112100.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "voucherType": "Journal",
+            "voucherNumber": "SKE/26-27/0211",
+            "narration": "Sales inv SKE/26-27/0211 dt 10-11-2026 - wire and MCB",
+            "accountingEntry": [
+              {
+                "ledgerName": "Om Builders",
+                "amount": -77644.0
+              },
+              {
+                "ledgerName": "Sales @18% - Local",
+                "amount": 65800.0
+              },
+              {
+                "ledgerName": "Output CGST",
+                "amount": 5922.0
+              },
+              {
+                "ledgerName": "Output SGST",
+                "amount": 5922.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-14",
+            "voucherType": "Journal",
+            "voucherNumber": "SKE/26-27/0212",
+            "narration": "Sales inv SKE/26-27/0212 dt 14-11-2026 - RCCB and wire",
+            "accountingEntry": [
+              {
+                "ledgerName": "Rajasthan Infra Projects LLP",
+                "amount": -106200.0
+              },
+              {
+                "ledgerName": "Sales @18% - Interstate",
+                "amount": 90000.0
+              },
+              {
+                "ledgerName": "Output IGST",
+                "amount": 16200.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-21",
+            "voucherType": "Journal",
+            "voucherNumber": "SKE/26-27/0213",
+            "narration": "Sales inv SKE/26-27/0213 dt 21-11-2026 - MCB and wire",
+            "accountingEntry": [
+              {
+                "ledgerName": "Om Builders",
+                "amount": -34456.0
+              },
+              {
+                "ledgerName": "Sales @18% - Local",
+                "amount": 29200.0
+              },
+              {
+                "ledgerName": "Output CGST",
+                "amount": 2628.0
+              },
+              {
+                "ledgerName": "Output SGST",
+                "amount": 2628.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-01",
+            "voucherType": "Journal",
+            "voucherNumber": "R/26-27/08",
+            "narration": "Rent bill R/26-27/08 dt 01-11-2026 - shop rent Nov 2026",
+            "accountingEntry": [
+              {
+                "ledgerName": "Office Rent",
+                "amount": -25000.0
+              },
+              {
+                "ledgerName": "Kirit Shah (Landlord)",
+                "amount": 25000.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "voucherType": "Journal",
+            "voucherNumber": "SB/2611/0457",
+            "narration": "Internet bill SB/2611/0457 dt 05-11-2026 - fibre rental Nov 2026",
+            "accountingEntry": [
+              {
+                "ledgerName": "Internet Charges",
+                "amount": -2500.0
+              },
+              {
+                "ledgerName": "Input CGST",
+                "amount": -225.0
+              },
+              {
+                "ledgerName": "Input SGST",
+                "amount": -225.0
+              },
+              {
+                "ledgerName": "Speedlink Broadband Pvt Ltd",
+                "amount": 2950.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-12",
+            "voucherType": "Journal",
+            "voucherNumber": "EB/1100457823/1126",
+            "narration": "Electricity bill EB/1100457823/1126 dt 12-11-2026 - cons 1100457823",
+            "accountingEntry": [
+              {
+                "ledgerName": "Electricity Charges",
+                "amount": -6840.0
+              },
+              {
+                "ledgerName": "Sabarmati Power Distribution Ltd",
+                "amount": 6840.0
+              }
+            ]
+          }
+        ],
+        "targetCompany": "Shree Krishna Electricals"
+      }
+    },
+    {
+      "tool": "voucher-receipt",
+      "voucher_ids": [
+        "K04",
+        "K06",
+        "K10",
+        "K12"
+      ],
+      "args": {
+        "vouchers": [
+          {
+            "date": "2026-11-12",
+            "voucherType": "Receipt",
+            "narration": "RTGS from Om Builders - SKE/26-27/0211 - UTR GMBKR52026111200042",
+            "ledgerCashBank": "Gujarat Mercantile Bank",
+            "receiptAmount": -77644.0,
+            "bankAllocations": [
+              {
+                "transactionType": "e-Fund Transfer",
+                "amount": -77644.0,
+                "instrumentNumber": "GMBKR52026111200042"
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Om Builders",
+                "amount": 77644.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-18",
+            "voucherType": "Receipt",
+            "narration": "NEFT from Rajasthan Infra Projects LLP - SKE/26-27/0212 - UTR N322264478120",
+            "ledgerCashBank": "Gujarat Mercantile Bank",
+            "receiptAmount": -106200.0,
+            "bankAllocations": [
+              {
+                "transactionType": "e-Fund Transfer",
+                "amount": -106200.0,
+                "instrumentNumber": "N322264478120"
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Rajasthan Infra Projects LLP",
+                "amount": 106200.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-27",
+            "voucherType": "Receipt",
+            "narration": "Cheque 000318 from Om Builders - part against SKE/26-27/0213",
+            "ledgerCashBank": "Gujarat Mercantile Bank",
+            "receiptAmount": -20000.0,
+            "bankAllocations": [
+              {
+                "transactionType": "Cheque/DD",
+                "amount": -20000.0,
+                "instrumentNumber": "000318"
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Om Builders",
+                "amount": 20000.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "voucherType": "Receipt",
+            "narration": "Interest credited by bank - Nov 2026",
+            "ledgerCashBank": "Gujarat Mercantile Bank",
+            "receiptAmount": -412.0,
+            "bankAllocations": [
+              {
+                "transactionType": "Others",
+                "amount": -412.0,
+                "instrumentNumber": "INT301126"
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Bank Interest Received",
+                "amount": 412.0
+              }
+            ]
+          }
+        ],
+        "targetCompany": "Shree Krishna Electricals"
+      }
+    },
+    {
+      "tool": "voucher-payment",
+      "voucher_ids": [
+        "C01",
+        "K01",
+        "K02",
+        "K03",
+        "K05",
+        "K07",
+        "K11"
+      ],
+      "args": {
+        "vouchers": [
+          {
+            "date": "2026-11-16",
+            "voucherType": "Payment",
+            "voucherNumber": "2847",
+            "narration": "Cash memo 2847 dt 16-11-2026 Navrang Stationers - A4 paper and pens",
+            "ledgerCashBank": "Cash",
+            "paymentAmount": 1180.0,
+            "bankAllocations": [
+              {
+                "transactionType": "Cash",
+                "amount": 1180.0
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Printing & Stationery",
+                "amount": -1180.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-01",
+            "voucherType": "Payment",
+            "narration": "NEFT to Kirit Shah - rent Nov 2026 - R/26-27/08 - UTR N305261234567",
+            "ledgerCashBank": "Gujarat Mercantile Bank",
+            "paymentAmount": 25000.0,
+            "bankAllocations": [
+              {
+                "transactionType": "e-Fund Transfer",
+                "amount": 25000.0,
+                "instrumentNumber": "N305261234567"
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Kirit Shah (Landlord)",
+                "amount": -25000.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-06",
+            "voucherType": "Payment",
+            "narration": "UPI to Speedlink Broadband - SB/2611/0457 - ref 631012458812",
+            "ledgerCashBank": "Gujarat Mercantile Bank",
+            "paymentAmount": 2950.0,
+            "bankAllocations": [
+              {
+                "transactionType": "UPI",
+                "amount": 2950.0,
+                "virtualPaymentAddress": "speedlink@gmbank",
+                "instrumentNumber": "631012458812"
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Speedlink Broadband Pvt Ltd",
+                "amount": -2950.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-08",
+            "voucherType": "Payment",
+            "narration": "NEFT to Patel Wires & Cables - PWC/26-27/418 - UTR N312261298765",
+            "ledgerCashBank": "Gujarat Mercantile Bank",
+            "paymentAmount": 103840.0,
+            "bankAllocations": [
+              {
+                "transactionType": "e-Fund Transfer",
+                "amount": 103840.0,
+                "instrumentNumber": "N312261298765"
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Patel Wires & Cables",
+                "amount": -103840.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-15",
+            "voucherType": "Payment",
+            "narration": "NEFT to Mumbai Switchgear - part payment against MSG/2026/1187 - UTR N319261311190",
+            "ledgerCashBank": "Gujarat Mercantile Bank",
+            "paymentAmount": 60000.0,
+            "bankAllocations": [
+              {
+                "transactionType": "e-Fund Transfer",
+                "amount": 60000.0,
+                "instrumentNumber": "N319261311190"
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Mumbai Switchgear Pvt Ltd",
+                "amount": -60000.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-20",
+            "voucherType": "Payment",
+            "narration": "Bill pay to Sabarmati Power - cons 1100457823 - ref BP2011784512",
+            "ledgerCashBank": "Gujarat Mercantile Bank",
+            "paymentAmount": 6840.0,
+            "bankAllocations": [
+              {
+                "transactionType": "e-Fund Transfer",
+                "amount": 6840.0,
+                "instrumentNumber": "BP2011784512"
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Sabarmati Power Distribution Ltd",
+                "amount": -6840.0
+              }
+            ]
+          },
+          {
+            "date": "2026-11-29",
+            "voucherType": "Payment",
+            "narration": "Bank service charges incl GST - Nov 2026",
+            "ledgerCashBank": "Gujarat Mercantile Bank",
+            "paymentAmount": 295.0,
+            "bankAllocations": [
+              {
+                "transactionType": "Others",
+                "amount": 295.0,
+                "instrumentNumber": "SC291126"
+              }
+            ],
+            "accountingEntry": [
+              {
+                "ledgerName": "Bank Charges",
+                "amount": -295.0
+              }
+            ]
+          }
+        ],
+        "targetCompany": "Shree Krishna Electricals"
+      }
+    },
+    {
+      "tool": "voucher-contra",
+      "voucher_ids": [
+        "K08"
+      ],
+      "args": {
+        "vouchers": [
+          {
+            "date": "2026-11-22",
+            "voucherType": "Contra",
+            "narration": "ATM cash withdrawal - GMB0421 Navrangpura",
+            "accountingEntry": [
+              {
+                "ledgerName": "Gujarat Mercantile Bank",
+                "amount": 10000.0
+              },
+              {
+                "ledgerName": "Cash",
+                "amount": -10000.0
+              }
+            ]
+          }
+        ],
+        "targetCompany": "Shree Krishna Electricals"
+      }
+    }
+  ]
+}
