@@ -25,7 +25,7 @@ Scripts are in `scripts/` next to this file; run them with `python3`. Read the r
 4. Load what already exists: `list-master` for `ledger` and `vouchertype`. Keep the ledger names; you will map to them.
 5. Check which posting tools are present. If `voucher-receipt`, `voucher-payment` or `voucher-contra` is missing, tell the user
    those entries will go in the XML file instead (they can enable the tools in Claude's connector settings or install
-   Tally MCP by AI Dhurandhar v7.14+).
+   Tally MCP by AI Dhurandhar v9.14+).
 
 ## Step 2 - Read every document
 

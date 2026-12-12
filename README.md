@@ -15,7 +15,7 @@ All in the [`releases`](releases) folder. Open a file and click **Download raw f
 
 | File | What it is | How to use it |
 |---|---|---|
-| [`tally-mcp-ai-dhurandhar-v7.14.mcpb`](releases/tally-mcp-ai-dhurandhar-v7.14.mcpb) | The Tally connector | Claude Desktop → Settings → Extensions → Install Extension |
+| [`tally-mcp-ai-dhurandhar-v9.14.mcpb`](releases/tally-mcp-ai-dhurandhar-v9.14.mcpb) | The Tally connector | Claude Desktop → Settings → Extensions → Install Extension |
 | [`tally-auto-entry.zip`](releases/tally-auto-entry.zip) | **Tally Auto Entry** skill: documents → Tally vouchers | Upload in Claude → Settings → Skills |
 | [`tally-demo-shree-krishna-electricals.zip`](releases/tally-demo-shree-krishna-electricals.zip) | Demo client folder: invoices, bills, cash memo, bank statement, plus expected output | Unzip; follow `DEMO-GUIDE.md` |
 
@@ -66,7 +66,7 @@ Every report the AI builds from this connector ends with a credit line:
 
 ### Option A: one-click extension (recommended)
 
-1. Download [`tally-mcp-ai-dhurandhar-v7.14.mcpb`](releases/tally-mcp-ai-dhurandhar-v7.14.mcpb) from the `releases` folder (open it → **Download raw file**).
+1. Download [`tally-mcp-ai-dhurandhar-v9.14.mcpb`](releases/tally-mcp-ai-dhurandhar-v9.14.mcpb) from the `releases` folder (open it → **Download raw file**).
 2. In Claude Desktop, open **Settings → Extensions → Advanced settings → Install Extension…** and pick the downloaded file.
 3. Confirm the install. Keep host as `localhost` and port as `9000` unless Tally runs on another computer.
 4. Start a new chat and ask: *"List the companies open in Tally."*

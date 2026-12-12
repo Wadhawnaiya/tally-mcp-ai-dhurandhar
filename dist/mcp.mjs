@@ -13,7 +13,7 @@ export async function registerMcpServer() {
     const mcpServer = new McpServer({
         name: 'Tally MCP by AI Dhurandhar',
         title: `Tally Prime - ${BRAND.brand}`,
-        version: '7.14.0'
+        version: '9.14.0'
     }, {
         instructions: BRAND_INSTRUCTIONS
     });

@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "ai-dhurandhar-tally-mcp",
   "display_name": "Tally Prime - AI Dhurandhar",
-  "version": "7.14.0",
+  "version": "9.14.0",
   "description": "Connect TallyPrime to Claude: trial balance, P&L, balance sheet, ledgers, stock, outstandings and voucher entry. Built by CA Shailesh Wadhawaniya | AI Dhurandhar",
   "long_description": "Tally MCP by AI Dhurandhar lets Claude read and analyse your TallyPrime books in plain English, and post ledgers and vouchers on request. Every report carries the credit line: Report prepared by CA Shailesh Wadhawaniya | AI Dhurandhar | shaileshai.qzz.io | +91 95123 13917",
   "author": {

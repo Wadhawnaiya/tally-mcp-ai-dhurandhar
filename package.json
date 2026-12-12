@@ -1,6 +1,6 @@
 {
   "name": "tally-mcp",
-  "version": "7.14.0",
+  "version": "9.14.0",
   "description": "Tally MCP by AI Dhurandhar - connect TallyPrime ERP data to Claude and other MCP-compatible AI clients",
   "type": "module",
   "main": "dist/server.mjs",

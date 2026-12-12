@@ -6,7 +6,7 @@
 - Demo client pack (Shree Krishna Electricals, Nov 2026) with presenter guide and expected output.
 - Ready-to-download files in `releases/`: connector `.mcpb`, skill `.zip`, demo `.zip`.
 
-## 7.14.0 - AI Dhurandhar edition (December 2026)
+## 9.14.0 - AI Dhurandhar edition (December 2026)
 - Rebranded as **Tally MCP by AI Dhurandhar** (CA Shailesh Wadhawaniya).
 - Every tool result now asks the AI to end reports with the AI Dhurandhar credit line.
 - Server sends branding instructions to the AI client when it connects.

@@ -42,7 +42,7 @@ Things the skill should catch (your talking points):
 
 ## One-time setup (do this the day before)
 
-1. **Install the connector.** In Claude Desktop, open Settings → Extensions and install `tally-mcp-ai-dhurandhar-v7.14.mcpb`.
+1. **Install the connector.** In Claude Desktop, open Settings → Extensions and install `tally-mcp-ai-dhurandhar-v9.14.mcpb`.
    Make sure the voucher tools (journal, receipt, payment, contra) and ledger-create-update are switched **on**.
 2. **Install the skill.** In Claude, upload `tally-auto-entry.zip` in the Skills section of Settings.
 3. **Create the demo company in TallyPrime.** Press Alt+K → Company → Create:
